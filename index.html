@@ -6,7 +6,7 @@
   <meta name="description" content="Conocé los trabajos de Techos El Pampa. Atención en Tandil, Rauch, Las Flores y Azul. Consultas por WhatsApp.">
   <link rel="canonical" href="https://techoselpampa.com/">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self' https://us-assets.i.posthog.com; base-uri 'self'; form-action 'none'; object-src 'none'; connect-src 'self' https://us.i.posthog.com https://us-assets.i.posthog.com">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Techos El Pampa | Trabajos en techos">
   <meta property="og:description" content="Trabajos en techos. Atención en Tandil, Rauch, Las Flores y Azul.">
@@ -44,6 +44,8 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="./site-analytics.css">
+  <script src="./site-analytics.js" defer></script>
 </head>
 <body>
   <header class="site-header">

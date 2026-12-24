@@ -185,3 +185,14 @@ a:focus-visible { outline: 2px solid var(--rust); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+
+/* UX: navegación y controles accesibles */
+@media (max-width: 640px) {
+  body { padding-bottom: calc(70px + env(safe-area-inset-bottom, 0px)); }
+  html { scroll-padding-bottom: calc(70px + env(safe-area-inset-bottom, 0px)); }
+  .mobile-whatsapp { bottom: calc(10px + env(safe-area-inset-bottom, 0px)); }
+}
+@media (min-width: 601px) and (max-width: 640px) {
+  body .tw3-consent-panel { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
+}
